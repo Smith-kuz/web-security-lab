@@ -49,18 +49,25 @@ web-security-lab/
 
 ```bash
 git clone https://github.com/Smith-kuz/web-security-lab.git
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/d063f72e-004b-452f-b00d-d0ec05848bdf" />
+
 cd web-security-lab
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/8e50a896-3f87-4edd-87bc-032a48f2df24" />
+
 ```
 
 Запуск уязвимой версии (база данных создаётся автоматически при запуске):
 
 ```bash
 python app.py
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/7fbcfcad-2ff2-4fcd-ba77-54154e5589b7" />
+
 ```
 
 Приложение будет доступно по адресу:
 
 http://127.0.0.1:8000/
+<img width="1427" height="1096" alt="image" src="https://github.com/user-attachments/assets/126581af-b0b2-42cd-b217-90f664981c91" />
 
 Тестовые учётные записи:
 
@@ -84,6 +91,8 @@ http://127.0.0.1:8000/
 
 ```bash
 python exploit.py
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/093bca88-5a03-4e5d-8e2d-bfaabcb602b0" />
+
 ```
 
 Скрипт отправляет специально сформированные POST-запросы и демонстрирует
@@ -131,6 +140,8 @@ patch -p1 < patches/fix_all.diff
 
 # или через git
 git apply patches/fix_all.diff
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/de6c3543-c78c-4894-a5d4-bd3b74155656" />
+
 ```
 
 После применения патча повторный запуск `exploit.py` подтверждает, что
